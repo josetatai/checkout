@@ -8,6 +8,6 @@ Lido automaticamente pelo Claude Code.
 - Repositório **público** (a Hostinger baixa sem chave): nunca colocar senha, token ou dado de cliente.
 - Para fazer qualquer uma dessas páginas, usar a skill `checkout-upsell-formare`.
 - Cada página é independente (`index.html` + `img/` própria), sem caminhos `../` para fora da pasta dela.
-- Upsell e downsell: `noindex`, Pixel só com PageView, botão da Kiwify colado sem mudar IDs nem atributos (só a aparência via CSS). Método e molde na skill `landing-page-formare` (`references/upsell.md`).
+- Upsell e downsell: `noindex`, Pixel só com PageView, botão da Kiwify colado sem mudar IDs nem atributos (só a aparência via CSS). Método e moldes na skill `checkout-upsell-formare`.
 - Pix: quem pagou por Pix recebe um novo QR Code ao aceitar o upsell (não é 1 clique). Confirmado na ajuda da Kiwify em 04/12/2026.
-- Ao mudar o endereço de uma página de obrigado/upsell, o endereço novo tem que ser trocado na Kiwify; a página antiga só sai do ar depois disso.
+- Ao mudar o endereço de uma página de obrigado/upsell, o endereço novo tem que ser trocado na Kiwify; a página antiga vira desvio (301) para a nova, nunca apagada sem desvio.
