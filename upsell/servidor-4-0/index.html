@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oferta especial · Coleção Servidor 4.0 + 4 Cartilhas | Instituto Formare</title>
+<meta name="description" content="Oferta para quem acabou de comprar o Livro Digital Completo: Coleção Servidor 4.0 + as 4 Cartilhas Servidor 4.0.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070F24">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+  if (window.tailwind) tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink:   { DEFAULT: '#070F24', 800: '#0A1633', 700: '#0E1F47', 600: '#13285A' },
+          glow:  { DEFAULT: '#1F6FE0', 300: '#6FA8FF' },
+          gold:  { DEFAULT: '#F7B928', 300: '#FFD66B' },
+          go:    { DEFAULT: '#22C55E', 600: '#16A34A' },
+          alert: { DEFAULT: '#F25C54' }
+        },
+        fontFamily: {
+          display: ['Anton', 'Impact', 'sans-serif'],
+          sans: ['Inter', 'system-ui', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+<style>
+  :root { color-scheme: dark; }
+  html { scroll-behavior: smooth; }
+  body { background: #070F24; color: #DCE6F7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  .font-display { letter-spacing: .01em; line-height: 1.02; text-transform: uppercase; }
+
+  /* barra de progresso */
+  #progress { position: fixed; top: 0; left: 0; height: 3px; width: 100%; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg,#1F6FE0,#F7B928); z-index: 60; }
+
+  /* brilho de fundo */
+  .halo { position: absolute; border-radius: 9999px; filter: blur(70px); pointer-events: none; z-index: 0; }
+  .grid-bg { background-image: linear-gradient(rgba(111,168,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(111,168,255,.07) 1px, transparent 1px); background-size: 44px 44px; mask-image: radial-gradient(ellipse at 50% 30%, #000 30%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse at 50% 30%, #000 30%, transparent 75%); }
+
+  /* palavra com brilho dourado passando */
+  .shine-text { background: linear-gradient(100deg,#F7B928 20%,#FFF3C4 40%,#F7B928 60%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 4s linear infinite; }
+  @keyframes shine { from { background-position: 150% 0; } to { background-position: -100% 0; } }
+
+  /* título que se monta */
+  .word { display: inline-block; opacity: 0; transform: translateY(.45em); animation: wordIn .6s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes wordIn { to { opacity: 1; transform: none; } }
+
+  /* botão principal */
+  .btn-go { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: .6rem; background: linear-gradient(180deg,#2BD467 0%,#16A34A 100%); color: #fff; font-weight: 800; border-radius: 9999px; padding: 1.1rem 2rem; font-size: 1.08rem; line-height: 1.2; text-align: center; box-shadow: 0 12px 30px -8px rgba(34,197,94,.6), inset 0 -3px 0 rgba(0,0,0,.15); transition: transform .2s ease, filter .2s ease; animation: pulse 2.6s ease-in-out infinite; }
+  .btn-go::after { content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent); transform: skewX(-20deg); animation: sweep 3.2s ease-in-out infinite; }
+  .btn-go:hover { transform: translateY(-2px); filter: brightness(1.06); }
+  @keyframes sweep { 0%,55% { left: -60%; } 100% { left: 130%; } }
+  @keyframes pulse { 0%,100% { box-shadow: 0 12px 30px -8px rgba(34,197,94,.6), 0 0 0 0 rgba(34,197,94,.45), inset 0 -3px 0 rgba(0,0,0,.15); } 50% { box-shadow: 0 12px 30px -8px rgba(34,197,94,.6), 0 0 0 12px rgba(34,197,94,0), inset 0 -3px 0 rgba(0,0,0,.15); } }
+  a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid #F7B928; outline-offset: 3px; border-radius: 12px; }
+
+  /* cartões de vidro */
+  .glass { background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03)); border: 1px solid rgba(111,168,255,.18); border-radius: 1.5rem; backdrop-filter: blur(6px); }
+
+  /* entrada ao rolar */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  .reveal.is-in { opacity: 1; transform: none; }
+  .d1 { transition-delay: .12s; } .d2 { transition-delay: .24s; } .d3 { transition-delay: .36s; }
+
+  /* hero: imagem entrando e brilho pulsando */
+  .hero-img { animation: heroIn 1.1s cubic-bezier(.2,.8,.2,1) .2s both; }
+  @keyframes heroIn { from { opacity: 0; transform: translateX(40px) scale(.97); } to { opacity: 1; transform: none; } }
+  .hero-glow { animation: breathe 5s ease-in-out infinite; }
+  @keyframes breathe { 0%,100% { opacity: .55; transform: scale(1); } 50% { opacity: .9; transform: scale(1.06); } }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+  /* cartões com inclinação 3D */
+  .tilt { transform-style: preserve-3d; transition: transform .25s ease; will-change: transform; }
+
+  /* faixa correndo */
+  .marquee { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+  .marquee:hover { animation-play-state: paused; }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+
+  /* antes e depois */
+  .ba { position: relative; overflow: hidden; border-radius: 1.75rem; touch-action: pan-y; user-select: none; }
+  .ba img { display: block; width: 100%; height: auto; pointer-events: none; }
+  .ba .after { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--pos,50%)); }
+  .ba .handle { position: absolute; top: 0; bottom: 0; left: var(--pos,50%); width: 3px; margin-left: -1.5px; background: #F7B928; box-shadow: 0 0 18px rgba(247,185,40,.8); pointer-events: none; }
+  .ba .knob { position: absolute; top: 50%; left: 50%; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 9999px; background: #F7B928; color: #070F24; display: grid; place-items: center; font-weight: 900; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+  .ba input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; margin: 0; }
+  .tag { position: absolute; top: 14px; padding: .35rem .8rem; border-radius: 9999px; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+
+  /* linha do método */
+  .rail { position: absolute; left: 27px; top: 10px; bottom: 10px; width: 3px; background: rgba(111,168,255,.15); border-radius: 3px; }
+  .rail-fill { position: absolute; left: 0; top: 0; width: 100%; height: 0; background: linear-gradient(#1F6FE0,#F7B928); border-radius: 3px; box-shadow: 0 0 14px rgba(247,185,40,.6); }
+  .step-dot { width: 57px; height: 57px; border-radius: 9999px; display: grid; place-items: center; background: #0E1F47; border: 2px solid rgba(111,168,255,.3); color: #6FA8FF; font-family: Anton, Impact, sans-serif; font-size: 1.4rem; transition: all .5s ease; position: relative; z-index: 1; }
+  .step.on .step-dot { background: #F7B928; border-color: #F7B928; color: #070F24; box-shadow: 0 0 0 6px rgba(247,185,40,.15), 0 0 30px rgba(247,185,40,.55); }
+  .step .step-body { opacity: .45; transition: opacity .5s ease; }
+  .step.on .step-body { opacity: 1; }
+
+  /* cartão da oferta com borda girando */
+  .offer { position: relative; border-radius: 2rem; padding: 2px; overflow: hidden; }
+  .offer::before { content: ""; position: absolute; inset: -60%; background: conic-gradient(from 0deg, #F7B928, #1F6FE0, transparent 40%, #F7B928 60%, #22C55E, transparent 85%, #F7B928); animation: spin 6s linear infinite; }
+  .offer > .inner { position: relative; border-radius: calc(2rem - 2px); background: linear-gradient(180deg,#0E1F47,#070F24); }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* galeria */
+  .gallery { scroll-snap-type: x mandatory; scrollbar-width: thin; }
+  .gallery > * { scroll-snap-align: center; }
+  dialog::backdrop { background: rgba(3,8,20,.88); }
+
+  /* FAQ */
+  details summary { list-style: none; cursor: pointer; }
+  details summary::-webkit-details-marker { display: none; }
+  details[open] .chev { transform: rotate(45deg); }
+  .chev { transition: transform .25s ease; }
+
+  /* barra fixa mobile */
+  #sticky { transform: translateY(110%); transition: transform .35s ease; }
+  #sticky.show { transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal, .word { opacity: 1 !important; transform: none !important; transition: none !important; animation: none !important; }
+    .hero-img, .hero-glow, .float, .marquee, .btn-go, .btn-go::after, .shine-text, .offer::before { animation: none !important; }
+    .shine-text { color: #F7B928; background: none; }
+    .tilt { transform: none !important; }
+  }
+</style>
+<style>
+  /* botão de upsell da Kiwify: só aparência (IDs e atributos intactos) */
+  main [id^="kiwify-upsell-lgJhFhm"] [id^="kiwify-upsell-trigger"] { display: block !important; width: 100% !important; background-color: #F7B928 !important; background-image: linear-gradient(180deg,#FFD66B 0%,#F7B928 100%) !important; max-width: none !important; color: #070F24 !important; font-family: Inter, system-ui, sans-serif !important; font-weight: 800 !important; font-size: 1.08rem !important; line-height: 1.25 !important; text-transform: none !important; border: 0 !important; border-radius: 9999px !important; padding: 1.15rem 1.6rem !important; cursor: pointer; box-shadow: 0 14px 34px -10px rgba(247,185,40,.7), inset 0 -3px 0 rgba(0,0,0,.15) !important; animation: pulseGold 2.6s ease-in-out infinite; }
+  main [id^="kiwify-upsell-lgJhFhm"] [id^="kiwify-upsell-trigger"]:hover { filter: brightness(1.05); }
+  main [id^="kiwify-upsell-lgJhFhm"] [id^="kiwify-upsell-cancel-trigger"] { margin-top: .9rem !important; text-align: center !important; color: rgba(255,255,255,.6) !important; font-size: .9rem !important; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; background: none !important; }
+  @keyframes pulseGold { 0%,100% { box-shadow: 0 14px 34px -10px rgba(247,185,40,.7), 0 0 0 0 rgba(247,185,40,.45), inset 0 -3px 0 rgba(0,0,0,.15); } 50% { box-shadow: 0 14px 34px -10px rgba(247,185,40,.7), 0 0 0 12px rgba(247,185,40,0), inset 0 -3px 0 rgba(0,0,0,.15); } }
+  @media (prefers-reduced-motion: reduce) { main [id^="kiwify-upsell-lgJhFhm"] [id^="kiwify-upsell-trigger"] { animation: none; } }
+  .play-big { width: 96px; height: 96px; border-radius: 9999px; background: #F7B928; color: #070F24; display: grid; place-items: center; box-shadow: 0 0 0 12px rgba(247,185,40,.22), 0 20px 50px -10px rgba(0,0,0,.6); animation: pulse 2.6s ease-in-out infinite; }
+</style>
+<!-- Meta Pixel (Pixel Instituto Formare): somente PageView nesta página -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1098378299639742');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1098378299639742&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
+</head>
+<body class="font-sans">
+
+<!-- 1. FAIXA NO TOPO -->
+<div class="bg-go-600 text-white text-center text-sm sm:text-base font-semibold px-4 py-3">
+  ✅ Compra confirmada! O acesso ao Livro Digital Completo chega no seu e-mail. Veja esta oferta para quem acabou de comprar.
+</div>
+
+<main>
+
+<!-- 2. TÍTULO + 3. VÍDEO -->
+<section class="relative overflow-hidden">
+  <canvas id="circuit" class="absolute inset-0 w-full h-full" aria-hidden="true"></canvas>
+  <div class="absolute inset-0 grid-bg" aria-hidden="true"></div>
+  <div class="halo bg-glow w-[34rem] h-[34rem] -top-40 -right-40 opacity-40" aria-hidden="true"></div>
+  <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 pt-8 pb-14 lg:pt-12 lg:pb-20 text-center">
+    <div class="inline-block bg-white/95 rounded-xl px-3 py-1.5">
+      <img src="img/logo-formare.webp" alt="Instituto Formare" width="385" height="90" class="h-8 sm:h-9 w-auto">
+    </div>
+    <h1 class="font-display mt-6 text-[2.2rem] sm:text-5xl lg:text-[3.6rem] text-white">
+      Você acabou de organizar a sua contratação. Agora, a pergunta é: <span class="shine-text">o que você pode colar na IA?</span>
+    </h1>
+    <p class="mt-5 text-lg sm:text-xl text-white/85 max-w-2xl mx-auto">
+      Só para quem acabou de comprar: <strong class="text-white">a Coleção Servidor 4.0 completa + as 4 Cartilhas por <span class="text-gold">R$ 67</span></strong>.
+    </p>
+
+    <!-- VÍDEO DE CONVENCIMENTO (arquivo próprio): colocar o arquivo em upsell/img/video-upsell.mp4 e a capa em upsell/img/video-upsell-capa.webp.
+         Enquanto o arquivo não existir, esta área se esconde sozinha. -->
+    <figure id="video-area" class="relative mx-auto mt-8 w-full max-w-sm">
+      <div class="hero-glow absolute inset-6 rounded-full bg-glow/60 blur-3xl" aria-hidden="true"></div>
+      <div class="relative rounded-[1.6rem] overflow-hidden bg-black ring-1 ring-glow/40 shadow-[0_30px_80px_-20px_rgba(31,111,224,.6)]">
+        <video id="video-up" class="block w-full h-auto" src="img/video-upsell.mp4" poster="img/video-upsell-capa.webp" playsinline preload="metadata" aria-label="Vídeo da oferta"></video>
+        <button type="button" id="video-play" class="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-ink/30 text-white" aria-label="Assistir ao vídeo com som">
+          <span class="play-big"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="font-bold text-lg drop-shadow">Assista com som</span>
+        </button>
+      </div>
+    </figure>
+
+    <!-- 11. BOTÃO 1 (abaixo do vídeo) -->
+    <div class="mt-8 max-w-xl mx-auto kiwify-slot" data-slot="1">
+      <!-- Botão de upsell gerado pela Kiwify (não alterar IDs nem atributos) -->
+<div id="kiwify-upsell-lgJhFhm" data-upsell-url="" data-downsell-url="" style="--kiwify-upsell-accept-bg:#2563eb;--kiwify-upsell-accept-color:#FFFFFF">
+  <button id="kiwify-upsell-trigger-lgJhFhm">Sim! Quero a coleção completa + 4 apostilas por R$ 67</button>
+  <div id="kiwify-upsell-cancel-trigger-lgJhFhm">Não, obrigado. Quero ir direto para o meu acesso</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PONTE COM O LIVRO COMPRADO -->
+<section class="relative overflow-hidden bg-ink-800">
+  <div class="halo bg-gold w-[28rem] h-[28rem] -bottom-40 -right-32 opacity-15" aria-hidden="true"></div>
+  <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <p class="reveal text-gold font-bold uppercase tracking-[.2em] text-sm">Da contratação para o resto do trabalho</p>
+    <div class="reveal glass p-6 sm:p-9 mt-5">
+      <p class="text-lg sm:text-xl text-white/90">Na contratação pública, a IA é uma ótima redatora e organizadora: ajuda no DFD, no ETP, no termo de referência e na revisão do edital. Mas <strong class="text-white">ela não é fonte de preço, não é fonte de norma e não decide nada</strong>. E o seu edital já é lido por robô do tribunal de contas.</p>
+      <p class="mt-5 text-white/75">O Volume 2 tem um capítulo inteiro sobre <strong class="text-gold">Compras e Licitações com IA</strong>, com o que já existe (MentorIA do Compras.gov.br, Chapecó/SC) e onde o cuidado é inegociável.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. VOCÊ SE RECONHECE? -->
+<section class="relative overflow-hidden">
+  <div class="halo bg-alert w-96 h-96 top-20 -left-40 opacity-15" aria-hidden="true"></div>
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <p class="reveal text-gold font-bold uppercase tracking-[.2em] text-sm">Você se reconhece?</p>
+    <h2 class="reveal font-display text-4xl sm:text-5xl text-white mt-3 max-w-3xl">A IA chegou à sua mesa <span class="text-alert">antes da orientação</span></h2>
+    <div class="mt-10 grid md:grid-cols-3 gap-5">
+      <div class="reveal glass p-6"><p class="font-display text-2xl text-white">"Posso colar isso aqui?"</p><p class="mt-2 text-white/75">Dúvida sobre colar processo com nome, CPF ou laudo numa ferramenta de IA.</p></div>
+      <div class="reveal d1 glass p-6"><p class="font-display text-2xl text-white">A pilha não diminui</p><p class="mt-2 text-white/75">Ofício, parecer, resposta de ouvidoria e ata, começando do zero todo dia.</p></div>
+      <div class="reveal d2 glass p-6"><p class="font-display text-2xl text-white">"Será que está certo?"</p><p class="mt-2 text-white/75">A IA pode inventar norma, número ou prazo, e quem assina é você. Já houve multa por citação falsa gerada com IA em processo de prefeitura.</p></div>
+    </div>
+    <div class="reveal mt-8 glass p-6 sm:p-8 grid sm:grid-cols-[auto_1fr] gap-6 items-center">
+      <div class="flex items-end gap-6">
+        <div><p class="font-display text-6xl text-alert leading-none">31%</p><p class="text-xs text-white/60 mt-1 uppercase tracking-wider">usavam IA generativa</p></div>
+        <div><p class="font-display text-6xl text-gold leading-none">10%</p><p class="text-xs text-white/60 mt-1 uppercase tracking-wider">tinham guia de uso</p></div>
+      </div>
+      <div>
+        <p class="text-white/85 text-lg">Em 2025, 31% das prefeituras usavam IA generativa em processos internos e só 10% tinham guia ou diretriz de uso.</p>
+        <p class="mt-2 text-xs text-white/50">Fonte: Cetic.br/NIC.br, TIC Governo 2025.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. MÉTODO -->
+<section class="relative overflow-hidden bg-ink-800">
+  <div class="absolute inset-0 grid-bg opacity-60" aria-hidden="true"></div>
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <div class="text-center max-w-3xl mx-auto">
+      <p class="reveal text-gold font-bold uppercase tracking-[.2em] text-sm">Como funciona</p>
+      <h2 class="reveal font-display text-4xl sm:text-5xl text-white mt-3">O método Servidor 4.0: <span class="shine-text">4 passos</span></h2>
+    </div>
+    <ol class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <li class="reveal glass p-6"><img src="img/icone-1.webp" alt="" width="120" height="120" loading="lazy" class="w-14 h-14 rounded-xl"><p class="mt-4 text-xs font-bold text-gold tracking-wider">01</p><h3 class="font-display text-2xl text-white">Pedir bem</h3><p class="mt-2 text-white/75 text-[15px]">Pedido em seis peças e prompt-mestre do servidor: papel, contexto, objetivo, tarefa, formato e limites.</p></li>
+      <li class="reveal d1 glass p-6"><img src="img/icone-2.webp" alt="" width="120" height="120" loading="lazy" class="w-14 h-14 rounded-xl"><p class="mt-4 text-xs font-bold text-gold tracking-wider">02</p><h3 class="font-display text-2xl text-white">Proteger dados</h3><p class="mt-2 text-white/75 text-[15px]">LGPD em linguagem de repartição e o semáforo "posso colar isto?".</p></li>
+      <li class="reveal d2 glass p-6"><img src="img/icone-3.webp" alt="" width="120" height="120" loading="lazy" class="w-14 h-14 rounded-xl"><p class="mt-4 text-xs font-bold text-gold tracking-wider">03</p><h3 class="font-display text-2xl text-white">Conferir</h3><p class="mt-2 text-white/75 text-[15px]">Os tipos de erro da IA e a conferência em 5 passos antes de assinar.</p></li>
+      <li class="reveal d3 glass p-6"><img src="img/icone-4.webp" alt="" width="120" height="120" loading="lazy" class="w-14 h-14 rounded-xl"><p class="mt-4 text-xs font-bold text-gold tracking-wider">04</p><h3 class="font-display text-2xl text-white">Liderar</h3><p class="mt-2 text-white/75 text-[15px]">Regras do setor, classificação de risco e plano de ação para a equipe.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 7. OS 4 LIVROS DIGITAIS -->
+<section class="relative overflow-hidden">
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <div class="text-center max-w-3xl mx-auto">
+      <p class="reveal text-gold font-bold uppercase tracking-[.2em] text-sm">O que você leva</p>
+      <h2 class="reveal font-display text-4xl sm:text-5xl text-white mt-3">Os 4 livros digitais <span class="shine-text">(351 páginas)</span></h2>
+    </div>
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      <article class="reveal glass p-5 sm:p-6 grid grid-cols-[96px_1fr] sm:grid-cols-[120px_1fr] gap-5 items-start">
+        <img src="img/capa-ebook-vol1.webp" alt="Capa do Volume 1: Comece com segurança" width="600" height="848" loading="lazy" class="w-full rounded-xl shadow-[0_20px_40px_-15px_rgba(0,0,0,.7)]">
+        <div><p class="text-xs font-bold uppercase tracking-wider text-gold">Volume 1 · 77 páginas</p><h3 class="font-display text-2xl text-white mt-1">Comece com segurança</h3>
+        <p class="mt-2 text-sm text-white/75">Onde a prefeitura está · O primeiro passo: conversar com a IA sem medo · O pedido que funciona: do uso raso ao uso profissional · O que nunca colocar na IA · Quando a IA erra · As regras do jogo: como organizar a prefeitura · IA para quem decide.</p></div>
+      </article>
+      <article class="reveal d1 glass p-5 sm:p-6 grid grid-cols-[96px_1fr] sm:grid-cols-[120px_1fr] gap-5 items-start">
+        <img src="img/capa-ebook-vol2.webp" alt="Capa do Volume 2: A máquina administrativa" width="600" height="848" loading="lazy" class="w-full rounded-xl shadow-[0_20px_40px_-15px_rgba(0,0,0,.7)]">
+        <div><p class="text-xs font-bold uppercase tracking-wider text-gold">Volume 2 · 100 páginas</p><h3 class="font-display text-2xl text-white mt-1">A máquina administrativa</h3>
+        <p class="mt-2 text-sm text-white/75">Dez tarefas em minutos · Documentos oficiais com IA · Atendimento, ouvidoria e transparência · Finanças e tributos · <strong class="text-gold">Compras e licitações</strong> · Jurídico e controle interno · RH e gestão de pessoas · De planilha a decisão · Automatize o repetitivo · Capítulo extra: seu primeiro assistente personalizado.</p></div>
+      </article>
+      <article class="reveal glass p-5 sm:p-6 grid grid-cols-[96px_1fr] sm:grid-cols-[120px_1fr] gap-5 items-start">
+        <img src="img/capa-ebook-vol3.webp" alt="Capa do Volume 3: Saúde, educação e assistência social" width="600" height="848" loading="lazy" class="w-full rounded-xl shadow-[0_20px_40px_-15px_rgba(0,0,0,.7)]">
+        <div><p class="text-xs font-bold uppercase tracking-wider text-gold">Volume 3 · 87 páginas</p><h3 class="font-display text-2xl text-white mt-1">Saúde, educação e assistência social</h3>
+        <p class="mt-2 text-sm text-white/75">Dados sensíveis nas secretarias que atendem de perto · Faltas e filas: a vaga que se perde · Atendimento ao paciente e a rotina da UBS · Apoio clínico com regra · A rede municipal de ensino e a IA · O professor e o gestor escolar · Atender melhor sem decidir pelo cidadão (CRAS/CREAS) · Benefício não se nega por máquina.</p></div>
+      </article>
+      <article class="reveal d1 glass p-5 sm:p-6 grid grid-cols-[96px_1fr] sm:grid-cols-[120px_1fr] gap-5 items-start">
+        <img src="img/capa-ebook-vol4.webp" alt="Capa do Volume 4: A cidade e a região" width="600" height="848" loading="lazy" class="w-full rounded-xl shadow-[0_20px_40px_-15px_rgba(0,0,0,.7)]">
+        <div><p class="text-xs font-bold uppercase tracking-wider text-gold">Volume 4 · 87 páginas</p><h3 class="font-display text-2xl text-white mt-1">A cidade e a região</h3>
+        <p class="mt-2 text-sm text-white/75">Meio ambiente e licenciamento · Defesa civil e riscos · Obras, zeladoria e serviços urbanos · Mobilidade e trânsito · Câmeras e reconhecimento facial: o debate antes de comprar · Saneamento e serviços autônomos · IA em consórcios públicos: a região fazendo junto o que o município pequeno não faz sozinho · O mapa completo e o seu plano de 90 dias.</p></div>
+      </article>
+    </div>
+    <p class="reveal mt-8 glass p-5 text-center text-white/85">Cada capítulo traz <strong class="text-white">casos reais de prefeituras brasileiras, passo a passo, prompts prontos, erros comuns, checklist e fontes</strong> para você conferir.</p>
+  </div>
+</section>
+
+<!-- 8. KIT -->
+<section class="relative overflow-hidden bg-ink-800">
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <div class="text-center max-w-3xl mx-auto">
+      <p class="reveal text-gold font-bold uppercase tracking-[.2em] text-sm">Kit de modelos</p>
+      <h2 class="reveal font-display text-4xl sm:text-5xl text-white mt-3">Kit com 20 arquivos <span class="shine-text">(5 por volume)</span>, em Word, Excel e PDF</h2>
+    </div>
+    <div class="mt-10 grid sm:grid-cols-2 gap-5">
+      <div class="reveal glass p-6"><p class="text-xs font-bold uppercase tracking-wider text-gold">Volume 1</p><ul class="mt-3 space-y-2 text-white/85 text-[15px]"><li>✓ Termo individual de uso responsável de IA</li><li>✓ Checklist "Posso colar isso na IA?"</li><li>✓ Autodiagnóstico: em que nível você está</li><li>✓ Roteiro de conferência em 5 passos</li><li>✓ Registro de uso de IA no setor (Excel)</li></ul></div>
+      <div class="reveal d1 glass p-6"><p class="text-xs font-bold uppercase tracking-wider text-gold">Volume 2</p><ul class="mt-3 space-y-2 text-white/85 text-[15px]"><li>✓ Kit de prompts por área administrativa</li><li>✓ Modelo de resposta a pedido de acesso à informação (LAI)</li><li>✓ Roteiro para montar as perguntas frequentes do atendimento</li><li>✓ Planilha de controle de demandas com fórmulas</li><li>✓ Checklist de conferência de documento gerado com IA</li></ul></div>
+      <div class="reveal glass p-6"><p class="text-xs font-bold uppercase tracking-wider text-gold">Volume 3</p><ul class="mt-3 space-y-2 text-white/85 text-[15px]"><li>✓ Protocolo de uso de IA na unidade de saúde</li><li>✓ Modelo de política de uso de IA na rede escolar</li><li>✓ Kit de prompts para professores</li><li>✓ Kit de prompts para CRAS e CREAS</li><li>✓ Checklist de dados sensíveis em saúde, educação e assistência</li></ul></div>
+      <div class="reveal d1 glass p-6"><p class="text-xs font-bold uppercase tracking-wider text-gold">Volume 4</p><ul class="mt-3 space-y-2 text-white/85 text-[15px]"><li>✓ Modelo de projeto de IA para a secretaria ou o consórcio</li><li>✓ Matriz de riscos de IA em 4 níveis</li><li>✓ Kit de prompts para meio ambiente, obras e defesa civil</li><li>✓ Plano de ação de 90 dias</li><li>✓ Checklist: 10 perguntas antes de contratar uma solução de IA</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. BÔNUS + CARTILHAS -->
+<section class="relative overflow-hidden">
+  <div class="halo bg-gold w-[30rem] h-[30rem] top-10 left-1/2 -translate-x-1/2 opacity-15" aria-hidden="true"></div>
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <div class="text-center max-w-3xl mx-auto">
+      <p class="reveal text-gold font-bold uppercase tracking-[.2em] text-sm">Bônus</p>
+      <h2 class="reveal font-display text-4xl sm:text-5xl text-white mt-3">E ainda: <span class="shine-text">3 bônus + as 4 Cartilhas</span></h2>
+    </div>
+    <div class="mt-10 grid sm:grid-cols-3 gap-5">
+      <div class="reveal glass p-6"><img src="img/capa-bonus1-guia-prompts.webp" alt="Capa do Guia de Prompts" width="560" height="791" loading="lazy" class="w-32 mx-auto rounded-xl"><h3 class="mt-4 font-display text-xl text-white text-center">Guia de Prompts: 6 modelos em Word</h3><p class="mt-2 text-sm text-white/75 text-center">Ofício, parecer técnico, termo de referência, resposta de ouvidoria, ata e plano de trabalho.</p></div>
+      <div class="reveal d1 glass p-6"><img src="img/capa-bonus2-mapa-ia.webp" alt="Capa do Mapa Qual IA para qual tarefa" width="560" height="791" loading="lazy" class="w-32 mx-auto rounded-xl"><h3 class="mt-4 font-display text-xl text-white text-center">Mapa "Qual IA para qual tarefa"</h3><p class="mt-2 text-sm text-white/75 text-center">6 tipos de ferramenta, tabela de tarefas e decisão em 5 perguntas.</p></div>
+      <div class="reveal d2 glass p-6"><img src="img/capa-bonus3-minuta.webp" alt="Capa da Minuta de decreto de uso de IA" width="400" height="718" loading="lazy" class="w-28 mx-auto rounded-xl"><h3 class="mt-4 font-display text-xl text-white text-center">Minuta de decreto de uso de IA na prefeitura</h3><p class="mt-2 text-sm text-white/75 text-center">Diretrizes, responsabilidades, limites e proteção de dados, para o município adaptar.</p></div>
+    </div>
+
+    <div class="reveal mt-12 rounded-[2rem] border border-gold/40 bg-gold/5 p-6 sm:p-9">
+      <p class="text-center text-xs font-bold uppercase tracking-[.2em] text-gold">+ Incluídas nesta oferta</p>
+      <h3 class="font-display text-3xl sm:text-4xl text-white text-center mt-2">As 4 Cartilhas Servidor 4.0</h3>
+      <p class="mt-2 text-center text-white/75">Uma por volume, ilustradas, para consulta rápida.</p>
+      <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-5">
+        <figure class="text-center"><img src="img/cartilha-vol1.webp" alt="Capa da Cartilha Vol. 1: Comece com segurança" width="400" height="565" loading="lazy" class="w-full rounded-xl shadow-[0_20px_40px_-15px_rgba(0,0,0,.7)]"><figcaption class="mt-3 text-sm text-white/80"><strong class="text-white">Vol. 1 · Comece com segurança</strong><br>Pedir bem · Proteger dados · Conferir · Liderar</figcaption></figure>
+        <figure class="text-center"><img src="img/cartilha-vol2.webp" alt="Capa da Cartilha Vol. 2: A máquina administrativa" width="400" height="565" loading="lazy" class="w-full rounded-xl shadow-[0_20px_40px_-15px_rgba(0,0,0,.7)]"><figcaption class="mt-3 text-sm text-white/80"><strong class="text-white">Vol. 2 · A máquina administrativa</strong><br>Documentos · Atendimento · Compras · Planilhas</figcaption></figure>
+        <figure class="text-center"><img src="img/cartilha-vol3.webp" alt="Capa da Cartilha Vol. 3: Saúde, educação e assistência social" width="400" height="565" loading="lazy" class="w-full rounded-xl shadow-[0_20px_40px_-15px_rgba(0,0,0,.7)]"><figcaption class="mt-3 text-sm text-white/80"><strong class="text-white">Vol. 3 · Saúde, educação e assistência social</strong></figcaption></figure>
+        <figure class="text-center"><img src="img/cartilha-vol4.webp" alt="Capa da Cartilha Vol. 4: A cidade e a região" width="400" height="565" loading="lazy" class="w-full rounded-xl shadow-[0_20px_40px_-15px_rgba(0,0,0,.7)]"><figcaption class="mt-3 text-sm text-white/80"><strong class="text-white">Vol. 4 · A cidade e a região</strong><br>Meio ambiente · Defesa civil · Obras · Consórcios</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. QUADRO DE PREÇO + 11. BOTÃO 2 -->
+<section id="oferta" class="relative overflow-hidden bg-ink-800">
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <div class="grid lg:grid-cols-[1.05fr_.95fr] gap-10 items-center">
+      <img src="img/mockup-colecao-cartilhas.webp" alt="Os 4 livros digitais da Coleção Servidor 4.0 e as 4 Cartilhas Servidor 4.0" width="1200" height="960" loading="lazy" class="reveal float w-full max-w-xl mx-auto rounded-[2rem]">
+      <div class="reveal offer">
+        <div class="inner p-6 sm:p-9">
+          <p class="text-center text-xs font-bold uppercase tracking-[.2em] text-gold">Só para quem acabou de comprar</p>
+          <ul class="mt-6 space-y-3 text-white/85">
+            <li class="flex justify-between gap-4 border-b border-white/10 pb-3"><span>Coleção Servidor 4.0 (4 livros + kit + 3 bônus)</span><span class="shrink-0 text-white/70">R$ 97</span></li>
+            <li class="flex justify-between gap-4 border-b border-white/10 pb-3"><span>4 Cartilhas Servidor 4.0</span><span class="shrink-0 text-white/70">R$ 27</span></li>
+            <li class="flex justify-between gap-4 font-bold"><span>Total</span><span class="shrink-0"><s class="decoration-alert decoration-2 text-white/70">R$ 124</s></span></li>
+          </ul>
+          <div class="mt-7 text-center">
+            <p class="text-white/70 uppercase tracking-wider text-sm font-bold">Só nesta página</p>
+            <p class="font-display text-7xl sm:text-8xl text-white leading-none mt-1">R$ <span class="text-gold">67</span></p>
+            <p class="mt-2 text-go font-bold">Economia de R$ 57</p>
+          </div>
+          <div class="mt-7 kiwify-slot" data-slot="2">
+            <!-- Botão de upsell gerado pela Kiwify (não alterar IDs nem atributos) -->
+<div id="kiwify-upsell-lgJhFhm" data-upsell-url="" data-downsell-url="" style="--kiwify-upsell-accept-bg:#2563eb;--kiwify-upsell-accept-color:#FFFFFF">
+  <button id="kiwify-upsell-trigger-lgJhFhm">Sim! Quero a coleção completa + 4 apostilas por R$ 67</button>
+  <div id="kiwify-upsell-cancel-trigger-lgJhFhm">Não, obrigado. Quero ir direto para o meu acesso</div>
+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. AUTOR + 13. CONFIANÇA -->
+<section class="relative overflow-hidden">
+  <div class="halo bg-glow w-[30rem] h-[30rem] -top-40 -left-40 opacity-25" aria-hidden="true"></div>
+  <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="reveal glass p-7 md:row-span-2">
+        <figure class="float-right ml-5 mb-3 w-28 sm:w-36"><img src="img/autor.webp" alt="José Antonio Tatai" width="480" height="600" loading="lazy" class="w-full rounded-2xl ring-2 ring-gold/40 object-cover aspect-[4/5]"></figure>
+        <p class="text-xs font-bold uppercase tracking-wider text-gold">O autor</p>
+        <h2 class="font-display text-3xl text-white mt-2">José Antonio Tatai</h2>
+        <p class="mt-3 text-white/80">Gestor público, com anos de experiência na administração municipal e em consórcios públicos.</p>
+        <ul class="mt-5 space-y-2 text-white/80 clear-right sm:clear-none">
+          <li class="flex gap-2"><span class="text-gold">▸</span>Formação em Gestão Pública</li>
+          <li class="flex gap-2"><span class="text-gold">▸</span>Pós-graduação em Cidades Inteligentes</li>
+          <li class="flex gap-2"><span class="text-gold">▸</span>MBA em Consórcios Intermunicipais</li>
+          <li class="flex gap-2"><span class="text-gold">▸</span>Especialização em Inteligência Artificial para Negócios</li>
+        </ul>
+      </div>
+      <div class="reveal d1 glass p-6"><h3 class="font-bold text-white text-lg">Ferramentas gratuitas</h3><p class="mt-1 text-white/75">Funciona com ferramentas gratuitas de uso geral. Nenhuma marca vendida, sem assinatura.</p></div>
+      <div class="reveal d2 glass p-6"><h3 class="font-bold text-white text-lg">Fontes em cada capítulo</h3><p class="mt-1 text-white/75">Fontes no fim de cada capítulo, com casos reais e normas citadas.</p></div>
+      <div class="reveal d1 glass p-6"><h3 class="font-bold text-white text-lg">Garantia de 7 dias</h3><p class="mt-1 text-white/75">Pela Kiwify.</p></div>
+      <div class="reveal d2 glass p-6"><h3 class="font-bold text-white text-lg">Mesma área de membros</h3><p class="mt-1 text-white/75">O acesso fica na mesma área de membros do Instituto Formare.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14. PERGUNTAS FREQUENTES -->
+<section class="relative bg-ink-800">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+    <h2 class="reveal font-display text-4xl sm:text-5xl text-white text-center">Perguntas frequentes</h2>
+    <div class="mt-10 space-y-3">
+      <!-- Pix: a Kiwify gera um novo QR Code Pix ao aceitar (não é 1 clique para quem pagou por Pix). Ver references/upsell.md da skill. -->
+      <details class="reveal glass p-0" open><summary class="flex items-center justify-between gap-4 p-5 sm:p-6 font-bold text-white text-lg">Vou pagar de novo?<span class="chev shrink-0 w-9 h-9 rounded-full bg-gold/15 text-gold grid place-items-center text-2xl leading-none" aria-hidden="true">+</span></summary><div class="px-5 sm:px-6 pb-6 -mt-1 text-white/75"><p>Só os R$ 67 desta oferta, se você aceitar.</p></div></details>
+      <details class="reveal glass p-0"><summary class="flex items-center justify-between gap-4 p-5 sm:p-6 font-bold text-white text-lg">Paguei o Livro Digital com Pix. Posso aceitar?<span class="chev shrink-0 w-9 h-9 rounded-full bg-gold/15 text-gold grid place-items-center text-2xl leading-none" aria-hidden="true">+</span></summary><div class="px-5 sm:px-6 pb-6 -mt-1 text-white/75"><p>Pode. Vai aparecer um novo QR Code Pix só com o valor desta oferta, para você pagar.</p></div></details>
+      <details class="reveal glass p-0"><summary class="flex items-center justify-between gap-4 p-5 sm:p-6 font-bold text-white text-lg">Meu Livro Digital está garantido?<span class="chev shrink-0 w-9 h-9 rounded-full bg-gold/15 text-gold grid place-items-center text-2xl leading-none" aria-hidden="true">+</span></summary><div class="px-5 sm:px-6 pb-6 -mt-1 text-white/75"><p>Sim, aceitando ou não esta oferta.</p></div></details>
+      <details class="reveal glass p-0"><summary class="flex items-center justify-between gap-4 p-5 sm:p-6 font-bold text-white text-lg">Nunca usei IA. Vou conseguir?<span class="chev shrink-0 w-9 h-9 rounded-full bg-gold/15 text-gold grid place-items-center text-2xl leading-none" aria-hidden="true">+</span></summary><div class="px-5 sm:px-6 pb-6 -mt-1 text-white/75"><p>Sim. O Volume 1 começa do primeiro comando.</p></div></details>
+      <details class="reveal glass p-0"><summary class="flex items-center justify-between gap-4 p-5 sm:p-6 font-bold text-white text-lg">Preciso pagar alguma ferramenta?<span class="chev shrink-0 w-9 h-9 rounded-full bg-gold/15 text-gold grid place-items-center text-2xl leading-none" aria-hidden="true">+</span></summary><div class="px-5 sm:px-6 pb-6 -mt-1 text-white/75"><p>Não. Os prompts funcionam nas versões gratuitas.</p></div></details>
+      <details class="reveal glass p-0"><summary class="flex items-center justify-between gap-4 p-5 sm:p-6 font-bold text-white text-lg">Serve para câmara, autarquia ou consórcio?<span class="chev shrink-0 w-9 h-9 rounded-full bg-gold/15 text-gold grid place-items-center text-2xl leading-none" aria-hidden="true">+</span></summary><div class="px-5 sm:px-6 pb-6 -mt-1 text-white/75"><p>Sim. O Volume 4 tem um capítulo sobre IA em consórcios públicos.</p></div></details>
+      <details class="reveal glass p-0"><summary class="flex items-center justify-between gap-4 p-5 sm:p-6 font-bold text-white text-lg">Tem garantia?<span class="chev shrink-0 w-9 h-9 rounded-full bg-gold/15 text-gold grid place-items-center text-2xl leading-none" aria-hidden="true">+</span></summary><div class="px-5 sm:px-6 pb-6 -mt-1 text-white/75"><p>Sim, 7 dias, pela Kiwify.</p></div></details>
+      <details class="reveal glass p-0"><summary class="flex items-center justify-between gap-4 p-5 sm:p-6 font-bold text-white text-lg">Substitui a assessoria jurídica?<span class="chev shrink-0 w-9 h-9 rounded-full bg-gold/15 text-gold grid place-items-center text-2xl leading-none" aria-hidden="true">+</span></summary><div class="px-5 sm:px-6 pb-6 -mt-1 text-white/75"><p>Não. É material informativo e educativo.</p></div></details>
+    </div>
+
+    <!-- 11. BOTÃO 3 (fim) -->
+    <div class="mt-12 kiwify-slot" data-slot="3">
+      <!-- Botão de upsell gerado pela Kiwify (não alterar IDs nem atributos) -->
+<div id="kiwify-upsell-lgJhFhm" data-upsell-url="" data-downsell-url="" style="--kiwify-upsell-accept-bg:#2563eb;--kiwify-upsell-accept-color:#FFFFFF">
+  <button id="kiwify-upsell-trigger-lgJhFhm">Sim! Quero a coleção completa + 4 apostilas por R$ 67</button>
+  <div id="kiwify-upsell-cancel-trigger-lgJhFhm">Não, obrigado. Quero ir direto para o meu acesso</div>
+</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 15. RODAPÉ -->
+<footer class="bg-black/40 border-t border-white/10 text-white/60">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 text-sm space-y-2 text-center">
+    <p>Material informativo e educativo, sem substituir a orientação jurídica do órgão nem a leitura das normas.</p>
+    <p>Instituto Formare · ZT Soluções · CNPJ 13.978.889/0001-28 · <a href="mailto:contato@institutoformare.com.br" class="underline underline-offset-4 hover:text-white">contato@institutoformare.com.br</a></p>
+    <p class="flex flex-wrap justify-center gap-x-5 gap-y-1">
+      <a href="https://land.institutoformare.com.br/livro-servidor-4-0/privacidade.html" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-white">Política de Privacidade</a>
+      <a href="https://land.institutoformare.com.br/livro-servidor-4-0/termos.html" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-white">Termos de Uso</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // entrada ao rolar
+  var els = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('is-in'); }); }
+  else {
+    var io = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (e) { io.observe(e); });
+  }
+
+  // vídeo: play grande, som só quando a pessoa toca; se o arquivo não existir, a área some
+  var area = document.getElementById('video-area'), v = document.getElementById('video-up'), play = document.getElementById('video-play');
+  function semVideo() { area.style.display = 'none'; }
+  v.addEventListener('error', semVideo);
+  var src = v.querySelector('source'); if (src) src.addEventListener('error', semVideo);
+  play.addEventListener('click', function () {
+    v.muted = false; v.controls = true;
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+    play.style.display = 'none';
+  });
+
+  // fundo de circuito animado (igual à página da coleção)
+  var cv = document.getElementById('circuit');
+  if (cv && !reduce) {
+    var ctx = cv.getContext('2d'), w, h, dpr = Math.min(2, window.devicePixelRatio || 1), nodes = [];
+    function size() { w = cv.clientWidth; h = cv.clientHeight; cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); nodes = []; var n = Math.round(Math.min(60, w * h / 16000)); for (var i = 0; i < n; i++) nodes.push({ x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25, gold: Math.random() < .15 }); }
+    function draw() {
+      ctx.clearRect(0, 0, w, h);
+      for (var i = 0; i < nodes.length; i++) { var a = nodes[i]; a.x += a.vx; a.y += a.vy; if (a.x < 0 || a.x > w) a.vx *= -1; if (a.y < 0 || a.y > h) a.vy *= -1; }
+      for (i = 0; i < nodes.length; i++) for (var j = i + 1; j < nodes.length; j++) { var b = nodes[j], dx = nodes[i].x - b.x, dy = nodes[i].y - b.y, d = dx * dx + dy * dy; if (d < 15000) { ctx.strokeStyle = 'rgba(111,168,255,' + (0.18 * (1 - d / 15000)) + ')'; ctx.beginPath(); ctx.moveTo(nodes[i].x, nodes[i].y); ctx.lineTo(nodes[i].x, b.y); ctx.lineTo(b.x, b.y); ctx.stroke(); } }
+      for (i = 0; i < nodes.length; i++) { var p = nodes[i]; ctx.fillStyle = p.gold ? 'rgba(247,185,40,.9)' : 'rgba(111,168,255,.8)'; ctx.beginPath(); ctx.arc(p.x, p.y, p.gold ? 2.2 : 1.6, 0, 6.283); ctx.fill(); }
+      requestAnimationFrame(draw);
+    }
+    size(); window.addEventListener('resize', size); draw();
+  }
+})();
+</script>
+<script src="https://snippets.kiwify.com/upsell-v2/upsell.min.js"></script>
+</body>
+</html>

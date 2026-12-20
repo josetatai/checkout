@@ -1,0 +1,21 @@
+# Checkout · Upsell · Downsell (Instituto Formare)
+
+Páginas de venda que ficam **depois** da landing page: checkout, upsell (oferta logo após a compra) e downsell (oferta mais barata para quem recusou o upsell). Separado das landing pages de propósito.
+
+## Pastas
+
+| Pasta | O que vai nela | Exemplo de endereço |
+|---|---|---|
+| `checkout/<produto>/` | Páginas de checkout | `land.institutoformare.com.br/checkout/checkout/<produto>/` |
+| `upsell/<produto>/` | Página de obrigado com oferta de upsell (botão de 1 clique da Kiwify) | `land.institutoformare.com.br/checkout/upsell/servidor-4-0/` |
+| `downsell/<produto>/` | Oferta para quem recusou o upsell | `land.institutoformare.com.br/checkout/downsell/<produto>/` |
+
+Cada página é independente: `index.html` + a pasta `img/` dela.
+
+## Páginas
+
+- `upsell/servidor-4-0/`: upsell do Livro Digital. Oferta do Servidor 4.0 + 4 cartilhas por R$ 67 (link Kiwify `lgJhFhm`). Veio da pasta `upsell/` do repositório `landing-servidor-4-0`.
+
+## Publicação
+
+Ainda não ligada à hospedagem. Quando for ligada, cada push na `main` publica sozinho (mesmo esquema da landing do Servidor 4.0).

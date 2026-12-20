@@ -1,0 +1,10 @@
+# Checkout, upsell e downsell (Instituto Formare)
+
+Lido automaticamente pelo Claude Code.
+
+- Falar com o José sempre em português simples. Mostrar antes de publicar mudanças grandes.
+- Este repositório guarda só as páginas **depois** da landing: `checkout/`, `upsell/` e `downsell/`, uma subpasta por produto (`upsell/servidor-4-0/`). Landing pages ficam em outro repositório (`landing-servidor-4-0`).
+- Cada página é independente (`index.html` + `img/` própria), sem caminhos `../` para fora da pasta dela.
+- Upsell e downsell: `noindex`, Pixel só com PageView, botão da Kiwify colado sem mudar IDs nem atributos (só a aparência via CSS). Método e molde na skill `landing-page-formare` (`references/upsell.md`).
+- Pix: quem pagou por Pix recebe um novo QR Code ao aceitar o upsell (não é 1 clique). Confirmado na ajuda da Kiwify em 04/12/2026.
+- Ao mudar o endereço de uma página de obrigado/upsell, o endereço novo tem que ser trocado na Kiwify; a página antiga só sai do ar depois disso.
