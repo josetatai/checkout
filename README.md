@@ -18,4 +18,6 @@ Cada página é independente: `index.html` + a pasta `img/` dela.
 
 ## Publicação
 
-Ainda não ligada à hospedagem. Quando for ligada, cada push na `main` publica sozinho (mesmo esquema da landing do Servidor 4.0).
+Automática: cada push na `main` avisa a Hostinger (GitHub Actions → `.github/workflows/publicar-hostinger.yml`), que baixa a versão nova na pasta `checkout` de `land.institutoformare.com.br`. Ligado em 20/12/2026.
+
+O repositório é **público** de propósito: a chave de acesso da Hostinger já está presa ao `landing-servidor-4-0`, e repositório público a Hostinger baixa sem chave. Nunca colocar senha, token ou dado de cliente aqui.

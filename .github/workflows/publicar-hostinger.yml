@@ -1,0 +1,18 @@
+# Publica as páginas na Hostinger (pasta checkout) a cada mudança na branch main.
+name: Publicar na Hostinger
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avisar a Hostinger para baixar a versão nova
+        # Envia o mesmo aviso que o GitHub mandaria por webhook (evento push, com os dados do push)
+        run: |
+          curl -fsS -X POST "https://webhooks.hostinger.com/deploy/123bf5b17cc86acd85dce0580ceab6ad" \
+            -H "Content-Type: application/json" \
+            -H "X-GitHub-Event: push" \
+            -H "User-Agent: GitHub-Hookshot/actions" \
+            --data @"$GITHUB_EVENT_PATH"
