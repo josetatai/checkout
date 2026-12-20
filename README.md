@@ -1,12 +1,12 @@
 # Checkout · Upsell · Downsell (Instituto Formare)
 
-Páginas de venda que ficam **depois** da landing page: checkout, upsell (oferta logo após a compra) e downsell (oferta mais barata para quem recusou o upsell). Separado das landing pages de propósito.
+Páginas de venda que ficam **depois** da landing page: página de pedido (checkout), upsell (oferta logo após a compra) e downsell (oferta mais barata para quem recusou o upsell). Separado das landing pages de propósito.
 
 ## Pastas
 
 | Pasta | O que vai nela | Exemplo de endereço |
 |---|---|---|
-| `checkout/<produto>/` | Páginas de checkout | `land.institutoformare.com.br/checkout/checkout/<produto>/` |
+| `pedido/<produto>/` | Página de pedido: o checkout com cara de página de venda, que leva ao pagamento da Kiwify | `land.institutoformare.com.br/checkout/pedido/<produto>/` |
 | `upsell/<produto>/` | Página de obrigado com oferta de upsell (botão de 1 clique da Kiwify) | `land.institutoformare.com.br/checkout/upsell/servidor-4-0/` |
 | `downsell/<produto>/` | Oferta para quem recusou o upsell | `land.institutoformare.com.br/checkout/downsell/<produto>/` |
 
